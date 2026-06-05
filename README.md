@@ -183,18 +183,3 @@ Optimal threshold:
 
 ## 🧪 Verifikasi Silang
 Program `otsu_core.py` membandingkan hasil implementasi manual dengan `cv2.threshold(..., cv2.THRESH_OTSU)`. Hasil seharusnya **identik** atau selisih 1 (karena perbedaan floor/ceil di berbagai implementasi).
-
----
-
-## 👥 Informasi Kelompok
-> Isi bagian ini dengan nama anggota kelompok sebelum dikumpulkan.
-
-| No | Nama | NIM |
-|----|------|-----|
-| 1  |      |     |
-| 2  |      |     |
-| 3  |      |     |
-| 4  |      |     |
-
-**Dosen:** Lisa Kristiana, Ph.D  
-**Tanggal Evaluasi:** 4 Juni 2026
